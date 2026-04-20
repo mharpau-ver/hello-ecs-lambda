@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env
+dist/
+hello-ecs-lambda.zip
